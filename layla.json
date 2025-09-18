@@ -1,0 +1,27 @@
+{
+  "name": "Sethen's Layla configuration",
+  "paths": {
+    "default": "/usr/local/bin",
+    "github": "~/Developer/"
+  },
+  "packages": [
+    { "type": "apt", "name": "brave-browser" },
+    { "type": "apt", "name": "cmake" },
+    { "type": "apt", "name": "curl" },
+    { "type": "apt", "name": "discord" },
+    { "type": "apt", "name": "docker-ce", "version": "latest" },
+    { "type": "apt", "name": "git" },
+    { "type": "apt", "name": "gparted" },
+    { "type": "apt", "name": "gpick" },
+    { "type": "apt", "name": "kitty" },
+    { "type": "apt", "name": "mdadm" },
+    { "type": "apt", "name": "nginx" },
+    { "type": "apt", "name": "ripgrep" },
+    { "type": "apt", "name": "spotify" },
+    { "type": "apt", "name": "tmux" },
+    { "type": "apt", "name": "virtualbox" },
+    { "type": "apt", "name": "vlc" },
+    { "type": "apt", "name": "xsel" },
+    { "type": "github", "repo": "sethen/dotfiles", "installPath": "~/Developer/" }
+  ]
+}
